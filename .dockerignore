@@ -1,0 +1,8 @@
+# Excluir carpetas de compilación
+bin/
+obj/
+
+# Excluir archivos innecesarios
+.vscode/
+.git/
+.gitignore
